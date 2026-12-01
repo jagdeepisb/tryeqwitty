@@ -26,6 +26,20 @@ Give an AI agent the [evaluation prompt](prompts/evaluate.md), the decision you 
 
 [Agent instructions](AGENT.md) · [Evaluation protocol](evaluation-protocol.md) · [Execution and evidence requirements](methodology/execution.md)
 
+### Copy-ready invocation
+
+The [complete evaluation prompt](prompts/evaluate.md) is authoritative. For a short invocation, copy the following into an agent that can access GitHub and your authorised company records.
+
+```text
+Evaluate the company I identify or describe in my attached
+materials. Use the latest published Eqwitty Open Diligence
+Standard at https://github.com/jagdeepisb/tryeqwitty/releases/latest.
+Resolve the published tag to its exact source commit, then read
+prompts/evaluate.md and follow its complete instructions from
+that same commit. My decision objective is [optional objective].
+Disclose missing access, evidence and unperformed checks.
+```
+
 ## See the method in use
 
 - [Monzo: growth, earnings quality and regulatory risk](examples/monzo-fy2026.md). A scoped public-source decision note on a real private banking group, with calculations and a regulatory record. AI-assisted, not independently expert-reviewed.
