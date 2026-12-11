@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" alt="eqwitty. | Open Diligence Standard" width="900">
+    <img src="assets/banner-light.svg" alt="Open Diligence Standard" width="900">
   </picture>
 </p>
 
@@ -16,13 +16,13 @@ Use this standard to assess a private company from a pitch deck, financial recor
 
 Give an AI agent the [evaluation prompt](prompts/evaluate.md), the decision you need to make and the company records you have permission to share. Use the commit attached to the latest published release throughout the assessment. Research and evidence review happen before the offline tools validate the inputs, calculate eligible metrics and render the memo.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/workflow-light.svg">
-    <img src="assets/workflow-light.svg" alt="Identify the business, investigate evidence, reconcile financials, challenge findings and verify the report." width="900">
-  </picture>
-</p>
+| Stage | Focus |
+| --- | --- |
+| Understand | Company profile and independent thesis |
+| Investigate | Material factors and external evidence |
+| Reconcile | Financial data, claims and assumptions |
+| Challenge | Contradictions, risks and valuation |
+| Validate | Traceable findings and reproducible outputs |
 
 [Agent instructions](AGENT.md) · [Evaluation protocol](evaluation-protocol.md) · [Execution and evidence requirements](methodology/execution.md)
 
